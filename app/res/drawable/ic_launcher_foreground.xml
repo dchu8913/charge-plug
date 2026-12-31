@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Plug + lightning bolt, kept inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- prongs -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M38,20 h6 v14 h-6 z M64,20 h6 v14 h-6 z" />
+    <!-- plug body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,44 a12,12 0 0 1 12,-12 h24 a12,12 0 0 1 12,12 v20 a14,14 0 0 1 -14,14 h-20 a14,14 0 0 1 -14,-14 z" />
+    <!-- cable -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M50,78 h8 v12 a4,4 0 0 1 -8,0 z" />
+    <!-- bolt -->
+    <path android:fillColor="#FFB703"
+        android:pathData="M59,40 L43,62 h9 L48,74 L67,51 h-10 z" />
+</vector>

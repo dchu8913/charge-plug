@@ -1,0 +1,20 @@
+# build outputs
+build/
+outputs/
+*.apk
+*.idsig
+# signing keys - never commit
+*.keystore
+*.jks
+# credentials / generated config - never commit
+chargeplug-config.txt
+login-qr.png
+*.dat
+# python
+__pycache__/
+.venv/
+# editor / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
